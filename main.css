@@ -1,0 +1,79 @@
+/* 	If you choose to create a mixed (vertical/horizontal) layout for your final project,
+	you will need the two "CSS grid" selectors below. In your HTML document, wrap whatever
+	content you want to follow the grid in a <div> with the class "wrapper." Then in the
+	selectors below, specify what settings you want for "grid-template-columns," "gap,"
+	and "max-width." You can also apply other properties to both the "wrapper" and
+	"@media" selectors that are needed for your design.  */
+
+.wrapper {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;  /*  <= Edit this setting per your design.  */
+	gap: 20px;  /*  <= Edit this setting per your design.  */
+}
+
+@media (max-width: 700px) {  /*  <= 700px is a good default "breakpoint," but you can adjust as needed.  */
+	.wrapper {
+		grid-template-columns: 1fr;
+	}
+}
+
+.article {
+	max-width: 1000px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+h1 {
+	font-style: bold;
+	font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+	font-size: 100px; 
+	text-align: center;
+	color: darkblue; 
+	background-color: beige;
+
+}
+
+h2 {
+	font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+	font-size: 50px;
+	text-align: center;
+
+}
+
+h5 {
+	font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+	font-size: 30px;
+	color: darkgray;
+
+}
+
+h6 {
+	font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+	font-size: 20px;
+	color: darkgray;
+}
+
+img {
+	max-width: 100%;
+}
+
+.h7 {
+	font-style: italic;
+}
+
+.h8 {
+	font-style: italic;
+}
+.photo {
+	max-width: 700px;
+	margin: 0 auto;
+}
+
+.map {
+	max-width: 700px;
+	margin: 0 auto;
+}
+
+
+
+
